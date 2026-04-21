@@ -5,10 +5,10 @@ FROM eclipse-temurin:17
 WORKDIR /app
 
 # Copy the Java source file into the container
-COPY App.java .
+COPY app.java .
 
 # Compile the Java file
-RUN javac App.java
+RUN javac app.java
 
 # Run the compiled Java program
 CMD ["java", "App"]
